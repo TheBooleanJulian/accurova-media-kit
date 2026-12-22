@@ -3,6 +3,7 @@
 The page to send when a company asks for the Accurova logo: https://media-kit.accurova.com.
 
 A static site on Cloudflare Workers. Everything served is in `public/`, committed, with no build on deploy.
+Cloudflare Workers Builds deploys every push to `main`. Work on `feature/*`, PR into `dev`, then PR `dev` into `main`.
 
 ## What is in it
 
