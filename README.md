@@ -12,6 +12,10 @@ version. PNG, SVG and PDF for all of them, JPG for the solid ones, one ZIP of ev
 
 Link straight to a section with `#horizontal`, `#stacked`, `#icon`, `#wordmark`, `#screen`, `#using` or `#text`.
 
+## Screenshots
+
+![Media kit page with light and dark logo downloads and a download everything button](docs/screenshots/media-kit.png)
+
 ## Changing it
 
 | To change | Edit |
