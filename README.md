@@ -1,6 +1,6 @@
 # Accurova media kit
 
-The page to send when a company asks for the Accurova logo: https://media-kit.accurova.com (not deployed yet).
+The page to send when a company asks for the Accurova logo: https://media-kit.accurova.com.
 
 A static site on Cloudflare Workers. Everything served is in `public/`, committed, with no build on deploy.
 
